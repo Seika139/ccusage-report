@@ -1,6 +1,9 @@
+[settings]
+# python version は .python-version を正とする (uv も同じファイルを読む)
+idiomatic_version_file_enable_tools = ["python"]
+
 [tools]
 dprint = "latest"
-python = "3.15.2"
 shellcheck = "latest"
 shfmt = "latest"
 uv = "latest"
